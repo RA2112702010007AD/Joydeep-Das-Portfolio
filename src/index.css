@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4, .font-editorial {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+@layer utilities {
+  .editorial-grid-bg {
+    background-image: linear-gradient(to right, rgba(201, 164, 92, 0.08) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(201, 164, 92, 0.08) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5EFE4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #073B43;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C9A45C;
+}
