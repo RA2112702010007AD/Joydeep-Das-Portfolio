@@ -87,7 +87,7 @@ export const CAREER_TIMELINE: CareerRole[] = [
     id: 'premsons',
     organisation: 'Premsons Motor Udyog Private Limited',
     subLabel: 'Maruti Suzuki Dealership Operations (Eastern India)',
-    designation: 'VICE PRESIDENT- SERVICE AND BODYSHOP OPERATIONS',
+    designation: 'Deputy Vice President - Service & Bodyshop',
     duration: 'April 2024 – Present (as stated in supplied LinkedIn profile)',
     periodShort: '2024 – Present',
     location: 'Ranchi, Jharkhand, India',
