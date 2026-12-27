@@ -87,7 +87,7 @@ export const CAREER_TIMELINE: CareerRole[] = [
     id: 'premsons',
     organisation: 'Premsons Motor Udyog Private Limited',
     subLabel: 'Maruti Suzuki Dealership Operations (Eastern India)',
-    designation: 'Head of Business Operations / General Manager',
+    designation: 'VICE PRESIDENT- SERVICE AND BODYSHOP OPERATIONS',
     duration: 'April 2024 – Present (as stated in supplied LinkedIn profile)',
     periodShort: '2024 – Present',
     location: 'Ranchi, Jharkhand, India',
